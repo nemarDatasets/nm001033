@@ -1,0 +1,26 @@
+{
+  "Name": "Parent-Infant Sync: Play and Video",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-NC-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Azhari, Atiqah",
+    "Gabrieli, Giulio",
+    "Esposito, Gianluca"
+  ],
+  "EthicsApprovals": [
+    "The study was conducted according to the guidelines of the Declaration of Helsinki, and approved by the Institutional Review Board (or Ethics Committee) of Nanyang Technological University (protocol code IRB-2018-06-016, 16 June 2018). (exa_primary:https://www.mdpi.com/2073-8994/14/5/998)"
+  ],
+  "ReferencesAndLinks": [
+    "https://researchdata.ntu.edu.sg/citation?persistentId=doi:10.21979/N9/R7D1UP",
+    "https://doi.org/10.3390/sym14050998"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://researchdata.ntu.edu.sg/citation?persistentId=doi:10.21979/N9/R7D1UP",
+      "DOI": "doi:10.21979/n9/r7d1up"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
