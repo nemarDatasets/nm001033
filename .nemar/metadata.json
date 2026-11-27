@@ -1,0 +1,91 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Azhari, Atiqah": {
+      "orcid": "0000-0002-8809-5635",
+      "affiliations": [
+        {
+          "name": "Nanyang Technological University"
+        }
+      ]
+    },
+    "Gabrieli, Giulio": {
+      "orcid": "0000-0002-9846-5767",
+      "affiliations": [
+        {
+          "name": "Nanyang Technological University"
+        }
+      ]
+    },
+    "Esposito, Gianluca": {
+      "orcid": "0000-0002-9442-0254",
+      "affiliations": [
+        {
+          "name": "Nanyang Technological University"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.21979/n9/r7d1up",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3390/sym14050998",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001033",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001033",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Parent-Infant Sync: Play and Video",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "388 MB (240 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of parent-child dyads during shared play, together with coded behavioral video data such as mutual gaze. It was collected to examine interpersonal neural synchrony and prefrontal cortex activation in parents and children during naturalistic interaction. The data are formatted in BIDS and derived from the original release in the NTU research data repository.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "parent-child interaction"
+    },
+    {
+      "term": "mutual gaze"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "shared play"
+    }
+  ],
+  "source_hash": "30c3280f3f21ba447ce33cc47ffd277a99e2a2e05943a20e1fbf5e1c5617c0cb"
+}
