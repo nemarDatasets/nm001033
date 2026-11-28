@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Parent-Infant Sync: Play and Video",
-  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset of parent-infant dyads recorded during shared play, with accompanying video-coded behavior. It supports study of interpersonal neural synchrony and prefrontal cortex activation during mother-child mutual gaze. The data derive from a Nanyang Technological University release on DR-NTU.",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of parent-infant dyads recorded during shared play and video viewing, in the context of parent-child interpersonal synchrony and hyperscanning. It is BIDS-formatted and based on a release from NTU's DR-NTU data repository. The associated publication examines asymmetric prefrontal cortex activation linked to mutual gaze during shared play.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,10 +42,10 @@
       "term": "parent-infant interaction"
     },
     {
-      "term": "mutual gaze"
+      "term": "interpersonal synchrony"
     },
     {
-      "term": "interpersonal synchrony"
+      "term": "mutual gaze"
     },
     {
       "term": "Prefrontal Cortex",
@@ -94,5 +94,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "830d4a7970e2151222788f364c9283cb2d1e0586408ad5e208e4d108a010d542"
+  "source_hash": "b2687dcefb8761ac2bfb8915dcdb61a7515083866d85b70bb3db02adfab07911"
 }
