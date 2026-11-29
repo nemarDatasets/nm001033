@@ -1,31 +1,125 @@
-participant_id
-sub-01
-sub-02
-sub-03
-sub-04
-sub-05
-sub-06
-sub-07
-sub-08
-sub-09
-sub-10
-sub-11
-sub-12
-sub-13
-sub-14
-sub-15
-sub-16
-sub-17
-sub-19
-sub-20
-sub-2018
-sub-21
-sub-22
-sub-23
-sub-25
-sub-26
-sub-27
-sub-28
-sub-29
-sub-30
-sub-32
+participant_id	dyad	study	role	source_member
+sub-FCS01C	FCS01	father-child	child	C
+sub-FCS01F	FCS01	father-child	father	F
+sub-FCS02C	FCS02	father-child	child	C
+sub-FCS02F	FCS02	father-child	father	F
+sub-FCS03C	FCS03	father-child	child	C
+sub-FCS03F	FCS03	father-child	father	F
+sub-FCS04C	FCS04	father-child	child	C
+sub-FCS04F	FCS04	father-child	father	F
+sub-FCS05C	FCS05	father-child	child	C
+sub-FCS05F	FCS05	father-child	father	F
+sub-FCS06C	FCS06	father-child	child	C
+sub-FCS06F	FCS06	father-child	father	F
+sub-FCS07C	FCS07	father-child	child	C
+sub-FCS07F	FCS07	father-child	father	F
+sub-FCS08S1	FCS08	father-child	n/a	1
+sub-FCS08S2	FCS08	father-child	n/a	2
+sub-FCS09C	FCS09	father-child	child	C
+sub-FCS09F	FCS09	father-child	father	F
+sub-FCS10C	FCS10	father-child	child	C
+sub-FCS10F	FCS10	father-child	father	F
+sub-FCS11C	FCS11	father-child	child	C
+sub-FCS11F	FCS11	father-child	father	F
+sub-FCS12C	FCS12	father-child	child	C
+sub-FCS12F	FCS12	father-child	father	F
+sub-FCS13C	FCS13	father-child	child	C
+sub-FCS13F	FCS13	father-child	father	F
+sub-FCS14C	FCS14	father-child	child	C
+sub-FCS14F	FCS14	father-child	father	F
+sub-FCS15C	FCS15	father-child	child	C
+sub-FCS15F	FCS15	father-child	father	F
+sub-FCS16C	FCS16	father-child	child	C
+sub-FCS16F	FCS16	father-child	father	F
+sub-FCS17C	FCS17	father-child	child	C
+sub-FCS17F	FCS17	father-child	father	F
+sub-FCS19C	FCS19	father-child	child	C
+sub-FCS19F	FCS19	father-child	father	F
+sub-FCS20C	FCS20	father-child	child	C
+sub-FCS20F	FCS20	father-child	father	F
+sub-FCS21C	FCS21	father-child	child	C
+sub-FCS21F	FCS21	father-child	father	F
+sub-FCS22C	FCS22	father-child	child	C
+sub-FCS22F	FCS22	father-child	father	F
+sub-FCS23C	FCS23	father-child	child	C
+sub-FCS23F	FCS23	father-child	father	F
+sub-FCS25C	FCS25	father-child	child	C
+sub-FCS25F	FCS25	father-child	father	F
+sub-FCS26C	FCS26	father-child	child	C
+sub-FCS26F	FCS26	father-child	father	F
+sub-FCS27C	FCS27	father-child	child	C
+sub-FCS27F	FCS27	father-child	father	F
+sub-FCS28C	FCS28	father-child	child	C
+sub-FCS28F	FCS28	father-child	father	F
+sub-FCS29C	FCS29	father-child	child	C
+sub-FCS29F	FCS29	father-child	father	F
+sub-FCS30C	FCS30	father-child	child	C
+sub-FCS30F	FCS30	father-child	father	F
+sub-FCS32C	FCS32	father-child	child	C
+sub-FCS32F	FCS32	father-child	father	F
+sub-NSFD11S1	NSFD11	mother-child	n/a	1
+sub-NSFD11S2	NSFD11	mother-child	n/a	2
+sub-NSFD13S1	NSFD13	mother-child	n/a	1
+sub-NSFD13S2	NSFD13	mother-child	n/a	2
+sub-NSFD14S1	NSFD14	mother-child	n/a	1
+sub-NSFD14S2	NSFD14	mother-child	n/a	2
+sub-NSFD15S1	NSFD15	mother-child	n/a	1
+sub-NSFD15S2	NSFD15	mother-child	n/a	2
+sub-NSFD16S1	NSFD16	mother-child	n/a	1
+sub-NSFD16S2	NSFD16	mother-child	n/a	2
+sub-NSFD17S1	NSFD17	mother-child	n/a	1
+sub-NSFD17S2	NSFD17	mother-child	n/a	2
+sub-NSFD18S1	NSFD18	mother-child	n/a	1
+sub-NSFD18S2	NSFD18	mother-child	n/a	2
+sub-NSFD19S1	NSFD19	mother-child	n/a	1
+sub-NSFD19S2	NSFD19	mother-child	n/a	2
+sub-NSFD1S1	NSFD1	mother-child	n/a	1
+sub-NSFD1S2	NSFD1	mother-child	n/a	2
+sub-NSFD20S1	NSFD20	mother-child	n/a	1
+sub-NSFD20S2	NSFD20	mother-child	n/a	2
+sub-NSFD21S1	NSFD21	mother-child	n/a	1
+sub-NSFD21S2	NSFD21	mother-child	n/a	2
+sub-NSFD22S1	NSFD22	mother-child	n/a	1
+sub-NSFD22S2	NSFD22	mother-child	n/a	2
+sub-NSFD23S1	NSFD23	mother-child	n/a	1
+sub-NSFD23S2	NSFD23	mother-child	n/a	2
+sub-NSFD24S1	NSFD24	mother-child	n/a	1
+sub-NSFD24S2	NSFD24	mother-child	n/a	2
+sub-NSFD25S1	NSFD25	mother-child	n/a	1
+sub-NSFD25S2	NSFD25	mother-child	n/a	2
+sub-NSFD26S1	NSFD26	mother-child	n/a	1
+sub-NSFD26S2	NSFD26	mother-child	n/a	2
+sub-NSFD27S1	NSFD27	mother-child	n/a	1
+sub-NSFD27S2	NSFD27	mother-child	n/a	2
+sub-NSFD29S1	NSFD29	mother-child	n/a	1
+sub-NSFD29S2	NSFD29	mother-child	n/a	2
+sub-NSFD2S1	NSFD2	mother-child	n/a	1
+sub-NSFD2S2	NSFD2	mother-child	n/a	2
+sub-NSFD30S1	NSFD30	mother-child	n/a	1
+sub-NSFD30S2	NSFD30	mother-child	n/a	2
+sub-NSFD31S1	NSFD31	mother-child	n/a	1
+sub-NSFD31S2	NSFD31	mother-child	n/a	2
+sub-NSFD33S1	NSFD33	mother-child	n/a	1
+sub-NSFD33S2	NSFD33	mother-child	n/a	2
+sub-NSFD34S1	NSFD34	mother-child	n/a	1
+sub-NSFD34S2	NSFD34	mother-child	n/a	2
+sub-NSFD35S1	NSFD35	mother-child	n/a	1
+sub-NSFD35S2	NSFD35	mother-child	n/a	2
+sub-NSFD36S1	NSFD36	mother-child	n/a	1
+sub-NSFD36S2	NSFD36	mother-child	n/a	2
+sub-NSFD37S1	NSFD37	mother-child	n/a	1
+sub-NSFD37S2	NSFD37	mother-child	n/a	2
+sub-NSFD3S1	NSFD3	mother-child	n/a	1
+sub-NSFD3S2	NSFD3	mother-child	n/a	2
+sub-NSFD4S1	NSFD4	mother-child	n/a	1
+sub-NSFD4S2	NSFD4	mother-child	n/a	2
+sub-NSFD5S1	NSFD5	mother-child	n/a	1
+sub-NSFD5S2	NSFD5	mother-child	n/a	2
+sub-NSFD6S1	NSFD6	mother-child	n/a	1
+sub-NSFD6S2	NSFD6	mother-child	n/a	2
+sub-NSFD7S1	NSFD7	mother-child	n/a	1
+sub-NSFD7S2	NSFD7	mother-child	n/a	2
+sub-NSFD8S1	NSFD8	mother-child	n/a	1
+sub-NSFD8S2	NSFD8	mother-child	n/a	2
+sub-NSFD9S1	NSFD9	mother-child	n/a	1
+sub-NSFD9S2	NSFD9	mother-child	n/a	2

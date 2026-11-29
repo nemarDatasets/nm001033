@@ -1,3 +1,6 @@
+1.0.3 2026-11-28
+  - Optode positions from the release's Homer SD.SrcPos/SD.DetPos added to the acq-nirx recordings (same layout the acq-homer recordings carry); optodes.tsv and coordsystem.json per subject. Signal data unchanged (content hash).
+  - Subjects relabelled one per person (sub-2018 and the mixed child/father subjects split); acq-nirx / acq-homer mark the two conversions of each recording; no data file changed (git mv only).
 1.0.2 2026-11-28
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.

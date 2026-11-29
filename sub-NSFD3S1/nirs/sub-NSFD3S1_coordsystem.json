@@ -1,0 +1,5 @@
+{
+  "NIRSCoordinateSystem": "Other",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "Probe coordinates from SD.SrcPos / SD.DetPos of the Homer .nirs files of the source release (SD.SpatialUnit: cm), written in mm; no head coordinate frame is stated."
+}

@@ -1,0 +1,17 @@
+{
+  "participant_id": {
+    "Description": "One BIDS subject per person (child, father or dyad member)"
+  },
+  "dyad": {
+    "Description": "Dyad folder in the source release (FCSnn: father-child, NSFDnn: mother-child)"
+  },
+  "study": {
+    "Description": "Which of the two source archives the recording comes from"
+  },
+  "role": {
+    "Description": "child or father where the source folder names it (CP/FP); n/a where the source names the members Subject1/Subject2 without a role"
+  },
+  "source_member": {
+    "Description": "Member code in the source folder name (C, F, or the number after 'Subject')"
+  }
+}
