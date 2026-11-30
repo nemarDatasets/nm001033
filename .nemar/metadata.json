@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Parent-Infant Sync: Play and Video",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from parent-child dyads during shared play and video viewing, collected to study interpersonal neural synchrony between parents and infants or children. It includes recordings from mother-child and father-child dyads, with behavioral coding of interaction such as mutual gaze. The data are provided in BIDS/SNIRF format, converted from NIRx raw folders and Homer .nirs files.",
+  "description": "Parent-child hyperscanning fNIRS dataset recorded from 29 father-child and 36 mother-child dyads during a 10-minute free-play session with toys. Recordings are raw continuous-wave amplitude from 20 prefrontal channels (760 and 850 nm), acquired with an NIRx NIRSport system. The dataset supports the study of interpersonal neural synchrony and prefrontal activation between parents and young children.",
+  "methods_description": "fNIRS was recorded with an NIRSport (NIRx) system using 8 sources and 7 detectors, giving 20 prefrontal channels at 760 and 850 nm and a 7.81 Hz sampling rate. Parent-child dyads took part in a 10-minute free-play session with toys. Each recording is provided as SNIRF converted from the NIRx raw folder and from the Homer .nirs copy.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,15 +43,13 @@
       "term": "parent-child interaction"
     },
     {
-      "term": "interpersonal synchrony"
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "free play"
     },
     {
       "term": "mutual gaze"
-    },
-    {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     }
   ],
   "related_identifiers": [
@@ -86,7 +85,7 @@
     "nirs"
   ],
   "sizes": [
-    "589 MB (364 files)"
+    "790 MB (488 files)"
   ],
   "formats": [
     ".json",
@@ -94,6 +93,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "fNIRS was recorded with NIRx systems from parent-child dyads (hyperscanning) during play and video conditions. Each recording is provided both as converted from the NIRx raw folder and from the Homer .nirs copy, with probe coordinates taken from the Homer SD structure. The study was approved by the Nanyang Technological University IRB.",
-  "source_hash": "3f0e4c0cc0ed52d38291a4ab9c56c2e736ff06f0fd3e1e3d3428b7402a983e5e"
+  "source_hash": "42833228e255c5f550f205d315174f67bde41108cf4167a5404193b98d2b191a"
 }
