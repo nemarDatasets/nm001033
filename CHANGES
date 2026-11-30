@@ -1,3 +1,9 @@
+1.0.4 2026-11-30
+  - README: obsolete note that optode positions are NaN removed; coordinates of both acquisition variants documented from the current files (source SD.SrcPos/DetPos, cm in acq-homer, mm in acq-nirx); study summary of play and co-viewing tasks added.
+  - SourceDatasets pinned to DR-NTU version 1.0.
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+
 1.0.3 2026-11-28
   - Optode positions from the release's Homer SD.SrcPos/SD.DetPos added to the acq-nirx recordings (same layout the acq-homer recordings carry); optodes.tsv and coordsystem.json per subject. Signal data unchanged (content hash).
   - Subjects relabelled one per person (sub-2018 and the mixed child/father subjects split); acq-nirx / acq-homer mark the two conversions of each recording; no data file changed (git mv only).

@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-NC-4.0",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "Authors": [
     "Azhari, Atiqah",
     "Gabrieli, Giulio",
@@ -19,7 +19,8 @@
   "SourceDatasets": [
     {
       "URL": "https://researchdata.ntu.edu.sg/citation?persistentId=doi:10.21979/N9/R7D1UP",
-      "DOI": "doi:10.21979/n9/r7d1up"
+      "DOI": "doi:10.21979/n9/r7d1up",
+      "Version": "1.0"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
