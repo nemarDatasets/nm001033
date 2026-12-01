@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Parent-Infant Sync: Play and Video",
-  "description": "Parent-child hyperscanning fNIRS dataset recorded from 29 father-child and 36 mother-child dyads during a 10-minute free-play session with toys. Recordings are raw continuous-wave amplitude from 20 prefrontal channels (760 and 850 nm), acquired with an NIRx NIRSport system. The dataset supports the study of interpersonal neural synchrony and prefrontal activation between parents and young children.",
-  "methods_description": "fNIRS was recorded with an NIRSport (NIRx) system using 8 sources and 7 detectors, giving 20 prefrontal channels at 760 and 850 nm and a 7.81 Hz sampling rate. Parent-child dyads took part in a 10-minute free-play session with toys. Each recording is provided as SNIRF converted from the NIRx raw folder and from the Homer .nirs copy.",
+  "description": "Hyperscanning functional near-infrared spectroscopy (fNIRS) recordings of parent-child dyads during a 10-minute free-play session with toys. The data cover 29 father-child and 36 mother-child dyads with preschool-aged children, recorded over the prefrontal cortex with 20 channels at 760 and 850 nm. This is a BIDS conversion of the DR-NTU release, with each recording provided from both NIRx raw and Homer .nirs sources.",
+  "methods_description": "fNIRS recorded with a NIRx NIRSport system (8 sources, 7 detectors, 20 prefrontal channels, 760 and 850 nm wavelengths, 7.81 Hz sampling) during free play between parent and child. Raw continuous-wave amplitude data are stored as SNIRF files, converted from NIRx raw folders and from Homer .nirs copies.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -93,5 +93,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "42833228e255c5f550f205d315174f67bde41108cf4167a5404193b98d2b191a"
+  "source_hash": "0a8aaf73f8a21b7ea003df31bf8571cac4ada6aa386e65f19472ba98d324f889"
 }
