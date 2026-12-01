@@ -2,6 +2,11 @@
 
 BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC-BY-NC-4.0**.
 
+
+## Citation and contact
+
+Azhari, Atiqah, Gabrieli, Giulio, Esposito, Gianluca. "Parent-Infant Sync: Play and Video". https://researchdata.ntu.edu.sg/citation?persistentId=doi:10.21979/N9/R7D1UP. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source & Attribution
 
 - **Source URL:** https://researchdata.ntu.edu.sg/citation?persistentId=doi:10.21979/N9/R7D1UP
@@ -30,3 +35,12 @@ BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC-BY-NC
 - Study (DR-NTU description): hyperscanning fNIRS of parent-child dyads, 29 father-child dyads (18 boys, 11 girls; fathers' mean age 38.07 years, children's 42.21 months) and 36 mother-child dyads (21 boys, 15 girls; mothers' mean age 34.75 years, children's 41.72 months), recorded during a 10-min free-play session with toys; the release also holds data of the dyads' co-viewing of animation clips (video task). Paper: Azhari et al. (2022), Symmetry 14(5):998 (NIRSport, NIRx; 8 sources, 7 detectors, 20 prefrontal channels; 760 and 850 nm; 7.81 Hz).
 - Source release: DR-NTU (Data) doi:10.21979/N9/R7D1UP, version 1.0 (2020-10-21, the only version), CC BY-NC 4.0.
 - This copy: 124 participants (one BIDS subject per person; participants.tsv gives dyad, study, role and source member), 239 SNIRF recordings of 40 channels (20 channels x 2 wavelengths, raw CW amplitude, 7.8125 Hz), each recording converted twice (acq-nirx from the NIRx raw folder, acq-homer from the Homer .nirs copy; see Subject structure). All of them are raw-intensity recordings, so they come from the release's raw archives (F-C_NIRS_Play_Raw.zip, M-C_NIRS_Play_Raw.zip) of the play session; the video co-viewing data of the release are processed OxyHb/DeoxyHb files (F-C_ and M-C_NIRS_Video_OxyHb.zip / _DeoxyHb.zip) and are not converted.
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-NC-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The study was conducted according to the guidelines of the Declaration of Helsinki, and approved by the Institutional Review Board (or Ethics Committee) of Nanyang Technological University (protocol code IRB-2018-06-016, 16 June 2018). (exa_primary:https://www.mdpi.com/2073-8994/14/5/998).
+
+## At a glance
+
+- 124 participant(s); 239 SNIRF recording(s); task(s): nirs; sampling 7.8125 Hz (conversion is signal-identical; details in Conversion below).

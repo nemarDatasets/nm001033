@@ -1,3 +1,10 @@
+1.0.5 2026-12-01
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
+
 1.0.4 2026-11-30
   - README: obsolete note that optode positions are NaN removed; coordinates of both acquisition variants documented from the current files (source SD.SrcPos/DetPos, cm in acq-homer, mm in acq-nirx); study summary of play and co-viewing tasks added.
   - SourceDatasets pinned to DR-NTU version 1.0.
