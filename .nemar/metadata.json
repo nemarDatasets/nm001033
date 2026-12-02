@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Parent-Infant Sync: Play and Video",
-  "description": "Hyperscanning fNIRS recordings of parent-child dyads, comprising 29 father-child and 36 mother-child pairs, collected during a 10-minute free-play session with toys. Signals were acquired over 20 prefrontal channels with an NIRx NIRSport system at two wavelengths (760 and 850 nm). The data support research on interpersonal neural synchrony and prefrontal activation during shared play. This BIDS conversion contains raw-intensity SNIRF recordings in both NIRx and Homer-derived variants.",
-  "methods_description": "Dyads were recorded with NIRx NIRSport fNIRS (8 sources, 7 detectors, 20 prefrontal channels, 760 and 850 nm, 7.81 Hz) during a 10-minute free-play session with toys. Raw continuous-wave amplitude data were converted to SNIRF from the NIRx raw folders and from the Homer .nirs copies.",
+  "description": "Hyperscanning fNIRS recordings from parent-child dyads (29 father-child and 36 mother-child pairs) during a 10-minute free-play session with toys. Recordings were acquired with an NIRx NIRSport system over 20 prefrontal channels and are provided as BIDS-formatted SNIRF files. The dataset is a signal-identical BIDS conversion of the DR-NTU release and supports research on interpersonal neural synchrony and prefrontal activation during shared play.",
+  "methods_description": "fNIRS recorded with an NIRx NIRSport (8 sources, 7 detectors, 20 prefrontal channels, wavelengths 760 and 850 nm, 7.81 Hz sampling) during a 10-minute free-play session with toys. Each recording is provided in two variants, converted from the NIRx raw folder and from the Homer .nirs copy.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -43,15 +43,13 @@
       "term": "parent-child interaction"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "prefrontal cortex"
     },
     {
-      "term": "interpersonal synchrony"
+      "term": "mutual gaze"
     },
     {
-      "term": "shared play"
+      "term": "free play"
     }
   ],
   "related_identifiers": [
@@ -91,9 +89,10 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "688e3d4aa1c4fc1c7f62279bf418a3033ec46505f2df8eb142c3f52213405beb"
+  "source_hash": "1fb978001542f93f4984223d8cc0af99406d932b4fe5a98a6b14007610abd68a"
 }
