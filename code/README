@@ -1,0 +1,5 @@
+# code/ auxiliary tables
+
+- `identical_recordings.tsv`: 63 groups (126 files) of identical time-series recordings within this deposit.
+- `shared_recordings_nm000887.tsv`: 178 recordings whose time-series arrays match recordings in NEMAR dataset `nm000887` (separate upstream DR-NTU collection `10.21979/N9/35DNCW`).
+- `subject_mapping.tsv` was removed in version 1.0.6 because it linked published participant codes to raw source paths containing day-level acquisition dates; non-identifying dyad, study, role, and source member codes remain in `participants.tsv`.

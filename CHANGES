@@ -1,3 +1,9 @@
+1.0.6 2026-12-02
+  - Privacy: removed code/subject_mapping.tsv so published participant codes are not linked to raw source paths containing day-level dates.
+  - README and code/README: documented omission of code/subject_mapping.tsv; preserved source DOI 10.21979/N9/R7D1UP and explicit play-only scope; removed contradictory unconfirmed-licence caveat and confirmed CC-BY-NC-4.0; fixed At-a-glance cross-reference.
+  - No BIDS recording file changed.
+  - Version in dataset_description.json set to 1.0.6 (was 1.0.5).
+
 1.0.5 2026-12-01
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
